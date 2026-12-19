@@ -51,5 +51,4 @@ The repository is organized to support collaborative development, reproducible e
 Collaborative academic research project.
 
 ## Status
-
-`In Progress`
+ready
